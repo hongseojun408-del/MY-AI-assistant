@@ -3,7 +3,7 @@ from huggingface_hub import InferenceClient
 from duckduckgo_search import DDGS
 
 # 1. 설정 (토큰은 배포 후 Streamlit Secrets에 넣는 것을 추천하지만, 일단 비워둡니다)
-HF_TOKEN = st.secrets["HF-TOKEN"]
+HF_TOKEN = st.secrets["HF_TOKEN"]
 MODEL_NAME = "Qwen/Qwen2.5-72B-Instruct"
 
 client = InferenceClient(model=MODEL_NAME, token=HF_TOKEN)

@@ -66,4 +66,4 @@ if user_input := st.chat_input("메시지를 입력하세요"):
     
     # 3. AI 답변 저장
     st.session_state.messages.append({"role": "assistant", "content": full_response})
-    main()
+
